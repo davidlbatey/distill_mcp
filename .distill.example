@@ -1,0 +1,28 @@
+# ─── Distill Configuration ───────────────────────────────────────────────────
+
+# Your interests (comma-separated, up to 10). Used as a narration lens.
+INTERESTS=entrepreneurship, cybersecurity, AI, startups
+
+# Default show style: The Briefing | The Debate | The Deep Dive | The Watercooler
+SHOW_STYLE=The Briefing
+
+# ─── TTS Provider ────────────────────────────────────────────────────────────
+# Uncomment the provider you want to use and add your API key.
+# Only one TTS_PROVIDER line should be active at a time.
+
+TTS_PROVIDER=openai
+OPENAI_API_KEY=sk-...
+
+# TTS_PROVIDER=elevenlabs
+# ELEVENLABS_API_KEY=...
+
+# TTS_PROVIDER=inworld
+# INWORLD_API_KEY=...
+
+# TTS_PROVIDER=system
+# (macOS `say` command — no API key required, robotic voices.
+#  Requires `ffmpeg` or `sox` installed to produce MP3 output:
+#    brew install ffmpeg)
+
+# ─── Output ──────────────────────────────────────────────────────────────────
+OUTPUT_DIR=~/Downloads

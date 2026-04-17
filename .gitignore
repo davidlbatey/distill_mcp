@@ -1,0 +1,5 @@
+node_modules/
+.distill
+.distill-data/
+*.log
+.DS_Store
