@@ -597,19 +597,16 @@ Finally, tell me in one short sentence: the filename, the number of turns, and t
     {
       title: "Generate a digest podcast from the queue",
       description:
-        "Generate a podcast from all queued articles, then clear the queue.",
-      argsSchema: { style: z.string().optional() },
+        "Generate a podcast from all queued articles, then clear the queue. Override the show style in natural language (e.g. \"make it a Debate style\").",
+      argsSchema: {},
     },
-    ({ style }) => ({
+    () => ({
       messages: [
         {
           role: "user",
           content: {
             type: "text",
-            text: podcastInstructions({
-              mode: "digest",
-              styleOverride: style,
-            }),
+            text: podcastInstructions({ mode: "digest" }),
           },
         },
       ],
